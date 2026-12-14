@@ -1,0 +1,14 @@
+LTspice 26.2.1 for Windows
+Circuit: L:\ltspice\惠斯通电桥结构\01\01.net
+Start Time: Sun Dec 13 23:25:07 2026
+solver = Normal
+Maximum thread count: 24
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+L:\ltspice\惠斯通电桥结构\01\01.net
+
+Total elapsed time: 0.077 seconds.
